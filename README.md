@@ -1,4 +1,4 @@
-# skillnexis-ml-week12
+# skillnexis-ml-week2
 
 ## Part A: House Price Prediction
 **File:** `Housing__price_with_LinearRegression.ipynb`
